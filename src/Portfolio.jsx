@@ -148,12 +148,28 @@ const SOCIALS = [
 const PROJECTS = {
   ar: [
     { id:"p1", title:"PlanMyTrip – منصة تخطيط رحلات", blurb:"اختيار وجهة وتواريخ مع توصيات وواجهة متعددة اللغات.", tags:["fs","react","sql"], image:"https://picsum.photos/seed/trip/1200/800", demo:"#", code:"#"},
-    { id:"p2", title:"CamliGuard – صفحة منتج تفاعلية", blurb:"أنيميشن تمرير، Reviews و FAQ، وتجربة هاتف ممتازة.", tags:["fe","react","framer"], image:"https://picsum.photos/seed/camera/1200/800", demo:"#", code:"#"},
+    {
+      id: "sasicam",
+      title: "SasiCam — صفحة منتج",
+      blurb: "لانديغ نظيف مع أنيميشن خفيفة ومُحسّن للموبايل.",
+      tags: ["fe","react","framer"],
+      image: "/projects/sasicam.jpg",
+      demo: "https://sasicam.vercel.app",
+      code: "https://github.com/Muhamed27/sasicam" // أو "#"
+    },    
     { id:"p3", title:"SmartShop – متجر إلكتروني", blurb:"سلة مشتريات وبوابة دفع تجريبية ولوحة منتجات.", tags:["fs","react","node"], image:"https://picsum.photos/seed/shop/1200/800", demo:"#", code:"#"},
-  ],
+      ],
   he: [
     { id:"p1", title:"PlanMyTrip – תכנון טיולים", blurb:"בחירת יעד ותאריכים עם המלצות וריבוי שפות.", tags:["fs","react","sql"], image:"https://picsum.photos/seed/trip/1200/800", demo:"#", code:"#"},
-    { id:"p2", title:"CamliGuard – דף מוצר אינטראקטיבי", blurb:"אנימציות גלילה, ביקורות ושאלות נפוצות.", tags:["fe","react","framer"], image:"https://picsum.photos/seed/camera/1200/800", demo:"#", code:"#"},
+    {
+      id: "sasicam",
+      title: "SasiCam — דף מוצר",
+      blurb: "לנדינג נקי עם אנימציות עדינות ומותאם לנייד.",
+      tags: ["fe","react","framer"],
+      image: "/projects/sasicam.jpg",
+      demo: "https://sasicam.vercel.app",
+      code: "https://github.com/Muhamed27/sasicam"
+    },
     { id:"p3", title:"SmartShop – חנות קטנה", blurb:"עגלה, תשלום ניסיוני ולוח ניהול.", tags:["fs","react","node"], image:"https://picsum.photos/seed/shop/1200/800", demo:"#", code:"#"},
   ],
 
@@ -170,7 +186,15 @@ const PROJECTS = {
 },
 
     { id:"p1", title:"PlanMyTrip – Travel Planner", blurb:"Pick destination & dates with suggestions. Multi-language.", tags:["fs","react","sql"], image:"https://picsum.photos/seed/trip/1200/800", demo:"#", code:"#"},
-    { id:"p2", title:"CamliGuard – Interactive Product Page", blurb:"Scroll animations, reviews & FAQ. Great on mobile.", tags:["fe","react","framer"], image:"https://picsum.photos/seed/camera/1200/800", demo:"#", code:"#"},
+    {
+      id: "sasicam",
+      title: "SasiCam — Product Landing",
+      blurb: "Clean landing with subtle animations, optimized for mobile.",
+      tags: ["fe","react","framer"],               // غيّر حسب التقنية
+      image: "/projects/sasicam.jpg",              // أو أي صورة مؤقتًا
+      demo: "https://sasicam.vercel.app",          // رابط الـ Live على Vercel
+      code: "https://github.com/Muhamed27/sasicam" // أو "#" لو ما بدك تعرض الكود
+    },
     { id:"p3", title:"SmartShop – Mini Store", blurb:"Cart, trial checkout, and product dashboard.", tags:["fs","react","node"], image:"https://picsum.photos/seed/shop/1200/800", demo:"#", code:"#"},
   ],
 };
